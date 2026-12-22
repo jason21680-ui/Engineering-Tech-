@@ -1,0 +1,287 @@
+Item,Group,ID,Nominal component,Xmin_mm,Ymin_mm,Zmin_mm,Xmax_mm,Ymax_mm,Zmax_mm,Service_dx_mm,Service_dy_mm,Service_dz_mm,ColorHex
+1,lower_shell,S01,Lower shell,-0.0,-99.116,-52.411,600.0,99.116,4.209,0,0,0,DEE5E6
+2,upper_shell,U01,Removable upper shell,-0.0,-99.337,-0.0,600.0,99.337,60.0,0,355,0,DEE5E6
+3,service_hatch,U02,Dorsal hatch,206.0,-48.0,43.526,378.0,48.0,60.0,0,355,46,607681
+4,frames,S02,Frame 57,55.0,-56.695,-32.325,59.0,56.695,0.0,0,0,0,607681
+4,frames,S03,Gear bridge 104,97.0,-69.284,-39.217,111.0,69.284,0.0,0,0,0,607681
+4,frames,S04,Frame 158,156.0,-78.866,-43.816,160.0,78.866,0.0,0,0,0,607681
+4,frames,S05,Frame 210,208.0,-86.817,-47.202,212.0,86.817,0.0,0,0,0,607681
+4,frames,S06,Frame 279,277.0,-92.442,-48.202,281.0,92.442,0.0,0,0,0,607681
+4,frames,S07,Frame 333,331.0,-94.292,-46.168,335.0,94.292,0.0,0,0,0,607681
+4,frames,S08,Gear bridge 365,358.0,-94.79,-44.502,372.0,94.79,0.0,0,0,0,607681
+4,frames,S09,Frame 399,397.0,-94.655,-41.807,401.0,94.655,0.0,0,0,0,607681
+4,frames,S10,Frame 445,443.0,-92.808,-38.539,447.0,92.808,0.0,0,0,0,607681
+4,frames,S11,Frame 494,492.0,-87.935,-34.378,496.0,87.935,0.0,0,0,0,607681
+4,frames,S12,Frame 539,537.0,-81.212,-28.338,541.0,81.212,0.0,0,0,0,607681
+5,decks,S13,Deck 55,55.0,-34.0,-17.0,109.0,34.0,-14.0,0,0,0,223743
+5,decks,S14,Deck 109,109.0,-48.0,-17.0,162.0,48.0,-14.0,0,0,0,223743
+5,decks,S15,Deck 162,162.0,-58.0,-17.0,210.0,58.0,-14.0,0,0,0,223743
+5,decks,S16,Deck 210,210.0,-67.0,-17.0,400.0,67.0,-14.0,0,0,0,223743
+5,decks,S17,Deck 400,400.0,-60.0,-17.0,490.0,60.0,-14.0,0,0,0,223743
+5,decks,S18,Deck 490,490.0,-45.0,-17.0,529.0,45.0,-14.0,0,0,0,223743
+5,decks,S19,Deck 529,529.0,-29.0,-17.0,550.0,29.0,-14.0,0,0,0,223743
+5,decks,S20,Forward separation panel,205.5,-54.5,-14.0,208.5,54.5,20.0,0,0,0,9AAFB7
+5,decks,S21,Pack center partition,213.0,-1.5,-14.0,327.0,1.5,12.0,0,0,0,9AAFB7
+5,decks,S22,Aft service partition,399.5,-53.0,-14.0,402.5,53.0,14.0,0,0,0,9AAFB7
+5,decks,S23,RH carrier post 211,209.3,32.3,-14.0,212.7,35.7,13.0,0,0,0,9AAFB7
+5,decks,S24,RH carrier post 365,363.3,32.3,-14.0,366.7,35.7,13.0,0,0,0,9AAFB7
+5,decks,S25,LH carrier post 211,209.3,-35.7,-14.0,212.7,-32.3,13.0,0,0,0,9AAFB7
+5,decks,S26,LH carrier post 365,363.3,-35.7,-14.0,366.7,-32.3,13.0,0,0,0,9AAFB7
+6,wing_rh,W01,RH Wing,207.491,70.856,-27.103,565.289,233.0,12.656,0,0,0,DEE5E6
+6,wing_rh,W02,RH Elevon,542.0,109.0,-18.374,565.452,200.525,3.363,0,0,0,E05B32
+6,wing_rh,W03,RH Fin,426.605,67.021,9.055,576.771,119.0,112.0,0,0,0,DEE5E6
+6,wing_rh,W04,RH Rudder,556.76,67.083,7.882,590.214,118.385,112.0,0,0,0,E05B32
+7,wing_lh,W05,LH Wing,207.491,-233.0,-27.103,565.289,-70.856,11.342,0,0,0,DEE5E6
+7,wing_lh,W06,LH Elevon,542.0,-200.525,-18.374,565.452,-109.0,3.363,0,0,0,E05B32
+7,wing_lh,W07,LH Fin,426.605,-119.0,9.055,576.771,-67.021,112.0,0,0,0,DEE5E6
+7,wing_lh,W08,LH Rudder,556.76,-118.385,7.882,590.214,-67.083,112.0,0,0,0,E05B32
+8,undercarriage,G01,RH brake controller,369.0,15.0,-14.0,397.0,39.0,4.0,0,0,0,337BA5
+8,undercarriage,G02,RH brake controller connector,391.0,22.0,4.0,395.0,32.0,6.4,0,0,0,DA9E38
+8,undercarriage,G03,LH brake controller,369.0,-39.0,-14.0,397.0,-15.0,4.0,0,0,0,337BA5
+8,undercarriage,G04,LH brake controller connector,391.0,-32.0,4.0,395.0,-22.0,6.4,0,0,0,DA9E38
+8,undercarriage,G05,Nose outer strut,98.65,-5.35,-54.0,109.35,5.35,-17.0,0,0,0,607681
+8,undercarriage,G06,Nose sliding member,100.4,-3.6,-66.0,107.6,3.6,-54.0,0,0,0,9AAFB7
+8,undercarriage,G07,Nose lower collar,97.6,-6.4,-54.0,110.4,6.4,-50.0,0,0,0,E05B32
+8,undercarriage,G08,Nose fork crown,99.5,-2.5,-69.0,108.5,13.5,-66.0,0,0,0,9AAFB7
+8,undercarriage,G09,Nose fork leg,100.0,9.5,-98.0,108.0,13.5,-69.0,0,0,0,607681
+8,undercarriage,G10,Nose axle,101.5,-7.5,-96.5,106.5,14.5,-91.5,0,0,0,9AAFB7
+8,undercarriage,G11,Nose tire,89.0,-6.0,-109.0,119.0,6.0,-79.0,0,0,0,22272B
+8,undercarriage,G12,Nose wheel,95.75,-5.5,-102.25,112.25,5.5,-85.75,0,0,0,9AAFB7
+8,undercarriage,G13,Nose hub cap,99.65,-7.5,-98.35,108.35,-5.5,-89.65,0,0,0,DA9E38
+8,undercarriage,G14,Nose bearing sleeve,96.8,5.5,-101.2,111.2,8.0,-86.8,0,0,0,607681
+8,undercarriage,G15,RH main outer strut,359.65,56.65,-54.0,370.35,67.35,-17.0,0,0,0,607681
+8,undercarriage,G16,RH main sliding member,361.4,58.4,-66.0,368.6,65.6,-54.0,0,0,0,9AAFB7
+8,undercarriage,G17,RH main lower collar,358.6,55.6,-54.0,371.4,68.4,-50.0,0,0,0,E05B32
+8,undercarriage,G18,RH main fork crown,360.5,59.5,-69.0,369.5,75.5,-66.0,0,0,0,9AAFB7
+8,undercarriage,G19,RH main fork leg,361.0,71.5,-93.0,369.0,75.5,-69.0,0,0,0,607681
+8,undercarriage,G20,RH main axle,362.5,54.5,-91.5,367.5,76.5,-86.5,0,0,0,9AAFB7
+8,undercarriage,G21,RH main tire,345.0,56.0,-109.0,385.0,68.0,-69.0,0,0,0,22272B
+8,undercarriage,G22,RH main wheel,354.0,56.5,-100.0,376.0,67.5,-78.0,0,0,0,9AAFB7
+8,undercarriage,G23,RH main hub cap,359.2,54.5,-94.8,370.8,56.5,-83.2,0,0,0,DA9E38
+8,undercarriage,G24,RH main brake disc,355.4,67.5,-98.6,374.6,70.0,-79.4,0,0,0,607681
+8,undercarriage,G25,RH main brake caliper,368.0,70.0,-92.5,374.0,71.5,-85.5,0,0,0,E05B32
+8,undercarriage,G26,LH main outer strut,359.65,-67.35,-54.0,370.35,-56.65,-17.0,0,0,0,607681
+8,undercarriage,G27,LH main sliding member,361.4,-65.6,-66.0,368.6,-58.4,-54.0,0,0,0,9AAFB7
+8,undercarriage,G28,LH main lower collar,358.6,-68.4,-54.0,371.4,-55.6,-50.0,0,0,0,E05B32
+8,undercarriage,G29,LH main fork crown,360.5,-75.5,-69.0,369.5,-59.5,-66.0,0,0,0,9AAFB7
+8,undercarriage,G30,LH main fork leg,361.0,-75.5,-93.0,369.0,-71.5,-69.0,0,0,0,607681
+8,undercarriage,G31,LH main axle,362.5,-76.5,-91.5,367.5,-54.5,-86.5,0,0,0,9AAFB7
+8,undercarriage,G32,LH main tire,345.0,-68.0,-109.0,385.0,-56.0,-69.0,0,0,0,22272B
+8,undercarriage,G33,LH main wheel,354.0,-67.5,-100.0,376.0,-56.5,-78.0,0,0,0,9AAFB7
+8,undercarriage,G34,LH main hub cap,359.2,-56.5,-94.8,370.8,-54.5,-83.2,0,0,0,DA9E38
+8,undercarriage,G35,LH main brake disc,355.4,-70.0,-98.6,374.6,-67.5,-79.4,0,0,0,607681
+8,undercarriage,G36,LH main brake caliper,368.0,-71.5,-92.5,374.0,-70.0,-85.5,0,0,0,E05B32
+8,undercarriage,G37,RH weight switch,362.5,67.35,-47.5,367.5,68.35,-42.5,0,0,0,DA9E38
+8,undercarriage,G38,LH weight switch,362.5,-68.35,-47.5,367.5,-67.35,-42.5,0,0,0,DA9E38
+9,controls,C01,RH elevon actuator,493.5,117.5,-13.0,522.5,132.5,-3.0,0,0,0,337BA5
+9,controls,C02,RH position encoder,513.2,121.2,-3.0,520.8,128.8,-1.0,0,0,0,DA9E38
+9,controls,C03,LH elevon actuator,493.5,-132.5,-13.0,522.5,-117.5,-3.0,0,0,0,337BA5
+9,controls,C04,LH position encoder,513.2,-128.8,-3.0,520.8,-121.2,-1.0,0,0,0,DA9E38
+9,controls,C05,Nose steering drive,94.0,-9.5,-14.0,114.0,9.5,2.0,0,0,0,337BA5
+9,controls,C06,Nose steering drive connector,108.0,-5.0,2.0,112.0,5.0,4.4,0,0,0,DA9E38
+9,controls,C07,RH rudder drive,499.0,21.0,-14.0,525.0,41.0,-1.0,0,0,0,337BA5
+9,controls,C08,RH rudder drive connector,519.0,26.0,-1.0,523.0,36.0,1.4,0,0,0,DA9E38
+9,controls,C09,RH rudder feedback,501.0,27.0,-1.0,509.0,35.0,1.0,0,0,0,DA9E38
+9,controls,C10,LH rudder drive,499.0,-41.0,-14.0,525.0,-21.0,-1.0,0,0,0,337BA5
+9,controls,C11,LH rudder drive connector,519.0,-36.0,-1.0,523.0,-26.0,1.4,0,0,0,DA9E38
+9,controls,C12,LH rudder feedback,501.0,-35.0,-1.0,509.0,-27.0,1.0,0,0,0,DA9E38
+9,controls,C13,Actuator interface,528.0,-21.5,-14.0,548.0,21.5,-1.0,0,0,0,337BA5
+9,controls,C14,Actuator interface connector,542.0,-5.0,-1.0,546.0,5.0,1.4,0,0,0,DA9E38
+9,controls,C15,RH elevon output spindle,516.0,124.0,-1.0,518.0,126.0,14.0,0,0,0,607681
+9,controls,C16,RH elevon crank,515.5,123.5,14.0,526.5,126.5,16.0,0,0,0,9AAFB7
+9,controls,C17,RH pushrod,526.5,124.3,14.3,547.5,125.7,15.7,0,0,0,607681
+9,controls,C18,RH surface horn,547.5,123.0,1.539,549.5,127.0,16.0,0,0,0,E05B32
+9,controls,C19,RH actuator cable tail,495.0,121.0,-3.0,501.0,129.0,0.0,0,0,0,DA9E38
+9,controls,C20,LH elevon output spindle,516.0,-126.0,-1.0,518.0,-124.0,14.0,0,0,0,607681
+9,controls,C21,LH elevon crank,515.5,-126.5,14.0,526.5,-123.5,16.0,0,0,0,9AAFB7
+9,controls,C22,LH pushrod,526.5,-125.7,14.3,547.5,-124.3,15.7,0,0,0,607681
+9,controls,C23,LH surface horn,547.5,-127.0,1.539,549.5,-123.0,16.0,0,0,0,E05B32
+9,controls,C24,LH actuator cable tail,495.0,-129.0,-3.0,501.0,-121.0,0.0,0,0,0,DA9E38
+10,avionics,A01,Air data computer,58.0,-11.0,-14.0,82.0,11.0,4.0,0,0,0,337BA5
+10,avionics,A02,Air data computer connector,76.0,-5.0,4.0,80.0,5.0,6.4,0,0,0,DA9E38
+10,avionics,A03,RH air pressure transducer,62.0,16.0,-14.0,82.0,28.0,-2.0,0,0,0,607681
+10,avionics,A04,RH air pressure transducer connector,76.0,17.5,-2.0,80.0,26.5,0.4,0,0,0,DA9E38
+10,avionics,A05,RH command receiver,86.5,13.5,-14.0,115.5,30.5,3.0,0,0,0,00898C
+10,avionics,A06,RH command receiver connector,109.5,17.0,3.0,113.5,27.0,5.4,0,0,0,DA9E38
+10,avionics,A07,RH flight computer,120.0,4.5,-14.0,154.0,33.5,7.0,0,0,0,337BA5
+10,avionics,A08,RH flight computer connector,148.0,14.0,7.0,152.0,24.0,9.4,0,0,0,DA9E38
+10,avionics,A09,RH FCC sink 1,123.0,6.5,7.0,125.0,31.5,10.0,0,0,0,9AAFB7
+10,avionics,A10,RH FCC sink 2,128.0,6.5,7.0,130.0,31.5,10.0,0,0,0,9AAFB7
+10,avionics,A11,RH FCC sink 3,133.0,6.5,7.0,135.0,31.5,10.0,0,0,0,9AAFB7
+10,avionics,A12,RH FCC sink 4,138.0,6.5,7.0,140.0,31.5,10.0,0,0,0,9AAFB7
+10,avionics,A13,RH inertial sensor,159.0,4.5,-14.0,179.0,27.5,2.0,0,0,0,607681
+10,avionics,A14,RH inertial sensor connector,173.0,11.0,2.0,177.0,21.0,4.4,0,0,0,DA9E38
+10,avionics,A15,RH navigation receiver,181.5,21.5,-14.0,196.5,38.5,0.0,0,0,0,68C8C2
+10,avionics,A16,RH navigation receiver connector,190.5,25.0,0.0,194.5,35.0,2.4,0,0,0,DA9E38
+10,avionics,A17,RH radio antenna strip,121.5,39.5,-14.0,156.5,44.5,-10.0,0,0,0,DA9E38
+10,avionics,A18,LH air pressure transducer,62.0,-28.0,-14.0,82.0,-16.0,-2.0,0,0,0,607681
+10,avionics,A19,LH air pressure transducer connector,76.0,-26.5,-2.0,80.0,-17.5,0.4,0,0,0,DA9E38
+10,avionics,A20,LH telemetry radio,86.5,-30.5,-14.0,115.5,-13.5,3.0,0,0,0,00898C
+10,avionics,A21,LH telemetry radio connector,109.5,-27.0,3.0,113.5,-17.0,5.4,0,0,0,DA9E38
+10,avionics,A22,LH flight computer,120.0,-33.5,-14.0,154.0,-4.5,7.0,0,0,0,337BA5
+10,avionics,A23,LH flight computer connector,148.0,-24.0,7.0,152.0,-14.0,9.4,0,0,0,DA9E38
+10,avionics,A24,LH FCC sink 1,123.0,-31.5,7.0,125.0,-6.5,10.0,0,0,0,9AAFB7
+10,avionics,A25,LH FCC sink 2,128.0,-31.5,7.0,130.0,-6.5,10.0,0,0,0,9AAFB7
+10,avionics,A26,LH FCC sink 3,133.0,-31.5,7.0,135.0,-6.5,10.0,0,0,0,9AAFB7
+10,avionics,A27,LH FCC sink 4,138.0,-31.5,7.0,140.0,-6.5,10.0,0,0,0,9AAFB7
+10,avionics,A28,LH inertial sensor,159.0,-27.5,-14.0,179.0,-4.5,2.0,0,0,0,607681
+10,avionics,A29,LH inertial sensor connector,173.0,-21.0,2.0,177.0,-11.0,4.4,0,0,0,DA9E38
+10,avionics,A30,LH navigation receiver,181.5,-38.5,-14.0,196.5,-21.5,0.0,0,0,0,68C8C2
+10,avionics,A31,LH navigation receiver connector,190.5,-35.0,0.0,194.5,-25.0,2.4,0,0,0,DA9E38
+10,avionics,A32,LH radio antenna strip,121.5,-44.5,-14.0,156.5,-39.5,-10.0,0,0,0,DA9E38
+10,avionics,A33,Command monitor,181.0,-15.0,-14.0,197.0,15.0,4.0,0,0,0,223743
+10,avionics,A34,Command monitor connector,191.0,-5.0,4.0,195.0,5.0,6.4,0,0,0,DA9E38
+10,avionics,A35,Recorder,501.5,-10.0,-14.0,524.5,10.0,3.0,0,0,0,E05B32
+10,avionics,A36,Recorder connector,518.5,-5.0,3.0,522.5,5.0,5.4,0,0,0,DA9E38
+10,avionics,A37,RH GNSS patch,182.5,23.5,0.0,189.5,36.5,4.0,0,0,0,DEE5E6
+10,avionics,A38,LH GNSS patch,182.5,-36.5,0.0,189.5,-23.5,4.0,0,0,0,DEE5E6
+10,avionics,A39,Flight test data interface,60.0,-8.0,4.0,70.0,8.0,7.0,0,0,0,68C8C2
+11,battery,P05,RH pack base,213.0,2.5,-14.0,327.0,51.5,-11.0,0,0,0,607681
+11,battery,P06,RH battery module 1,215.0,3.5,-11.0,241.0,50.5,7.0,0,0,0,223743
+11,battery,P07,RH module cap 1,215.5,4.0,7.0,240.5,50.0,8.6,0,0,0,337BA5
+11,battery,P08,RH battery module 2,243.0,3.5,-11.0,269.0,50.5,7.0,0,0,0,223743
+11,battery,P09,RH module cap 2,243.5,4.0,7.0,268.5,50.0,8.6,0,0,0,337BA5
+11,battery,P10,RH battery module 3,271.0,3.5,-11.0,297.0,50.5,7.0,0,0,0,223743
+11,battery,P11,RH module cap 3,271.5,4.0,7.0,296.5,50.0,8.6,0,0,0,337BA5
+11,battery,P12,RH battery module 4,299.0,3.5,-11.0,325.0,50.5,7.0,0,0,0,223743
+11,battery,P13,RH module cap 4,299.5,4.0,7.0,324.5,50.0,8.6,0,0,0,337BA5
+11,battery,P14,RH bus cover,215.0,40.0,8.6,325.0,46.0,11.4,0,0,0,E05B32
+11,battery,P15,RH battery monitor,216.0,9.0,8.6,324.0,17.0,11.4,0,0,0,DA9E38
+11,battery,P16,RH pack disconnect,331.0,10.5,-14.0,361.0,33.5,8.0,0,0,0,E05B32
+11,battery,P17,RH pack disconnect connector,355.0,17.0,8.0,359.0,27.0,10.4,0,0,0,DA9E38
+11,battery,P18,RH fuse module,331.0,35.5,-14.0,361.0,52.5,5.0,0,0,0,607681
+11,battery,P19,RH fuse module connector,355.0,39.0,5.0,359.0,49.0,7.4,0,0,0,DA9E38
+11,battery,P20,LH pack base,213.0,-51.5,-14.0,327.0,-2.5,-11.0,0,0,0,607681
+11,battery,P21,LH battery module 1,215.0,-50.5,-11.0,241.0,-3.5,7.0,0,0,0,223743
+11,battery,P22,LH module cap 1,215.5,-50.0,7.0,240.5,-4.0,8.6,0,0,0,337BA5
+11,battery,P23,LH battery module 2,243.0,-50.5,-11.0,269.0,-3.5,7.0,0,0,0,223743
+11,battery,P24,LH module cap 2,243.5,-50.0,7.0,268.5,-4.0,8.6,0,0,0,337BA5
+11,battery,P25,LH battery module 3,271.0,-50.5,-11.0,297.0,-3.5,7.0,0,0,0,223743
+11,battery,P26,LH module cap 3,271.5,-50.0,7.0,296.5,-4.0,8.6,0,0,0,337BA5
+11,battery,P27,LH battery module 4,299.0,-50.5,-11.0,325.0,-3.5,7.0,0,0,0,223743
+11,battery,P28,LH module cap 4,299.5,-50.0,7.0,324.5,-4.0,8.6,0,0,0,337BA5
+11,battery,P29,LH bus cover,215.0,-46.0,8.6,325.0,-40.0,11.4,0,0,0,E05B32
+11,battery,P30,LH battery monitor,216.0,-17.0,8.6,324.0,-9.0,11.4,0,0,0,DA9E38
+11,battery,P31,LH pack disconnect,331.0,-33.5,-14.0,361.0,-10.5,8.0,0,0,0,E05B32
+11,battery,P32,LH pack disconnect connector,355.0,-27.0,8.0,359.0,-17.0,10.4,0,0,0,DA9E38
+11,battery,P33,LH fuse module,331.0,-52.5,-14.0,361.0,-35.5,5.0,0,0,0,607681
+11,battery,P34,LH fuse module connector,355.0,-49.0,5.0,359.0,-39.0,7.4,0,0,0,DA9E38
+11,battery,P53,RH pack temperature pickup,255.5,21.5,8.6,264.5,26.5,10.4,0,0,0,68C8C2
+11,battery,P54,RH voltage sense bus,216.0,29.5,8.6,324.0,32.5,10.4,0,0,0,DA9E38
+11,battery,P55,LH pack temperature pickup,255.5,-26.5,8.6,264.5,-21.5,10.4,0,0,0,68C8C2
+11,battery,P56,LH voltage sense bus,216.0,-32.5,8.6,324.0,-29.5,10.4,0,0,0,DA9E38
+11,battery,P57,Charge connector housing,330.0,-7.0,-14.0,344.0,7.0,6.0,0,0,0,607681
+11,battery,P58,Service receptacle,331.0,-6.0,6.0,343.0,6.0,10.0,0,0,0,DA9E38
+11,battery,P59,Isolation monitor,345.0,-7.0,-14.0,359.0,7.0,6.0,0,0,0,E05B32
+12,power,P01,RH essential converter,166.5,43.0,-14.0,203.5,55.0,-2.0,0,0,0,E05B32
+12,power,P02,RH essential converter connector,197.5,44.5,-2.0,201.5,53.5,0.4,0,0,0,DA9E38
+12,power,P03,LH essential converter,166.5,-55.0,-14.0,203.5,-43.0,-2.0,0,0,0,E05B32
+12,power,P04,LH essential converter connector,197.5,-53.5,-2.0,201.5,-44.5,0.4,0,0,0,DA9E38
+12,power,P35,Standby supply,364.0,-12.0,-14.0,396.0,12.0,6.0,0,0,0,607681
+12,power,P36,Standby supply connector,390.0,-5.0,6.0,394.0,5.0,8.4,0,0,0,DA9E38
+12,power,P37,RH motor inverter,408.0,17.5,-14.0,454.0,48.5,6.0,0,0,0,223743
+12,power,P38,RH motor inverter connector,448.0,28.0,6.0,452.0,38.0,8.4,0,0,0,DA9E38
+12,power,P39,RH inverter fin 1,411.0,19.5,6.0,413.0,46.5,11.0,0,0,0,9AAFB7
+12,power,P40,RH inverter fin 2,417.0,19.5,6.0,419.0,46.5,11.0,0,0,0,9AAFB7
+12,power,P41,RH inverter fin 3,423.0,19.5,6.0,425.0,46.5,11.0,0,0,0,9AAFB7
+12,power,P42,RH inverter fin 4,429.0,19.5,6.0,431.0,46.5,11.0,0,0,0,9AAFB7
+12,power,P43,RH inverter fin 5,435.0,19.5,6.0,437.0,46.5,11.0,0,0,0,9AAFB7
+12,power,P44,RH inverter fin 6,441.0,19.5,6.0,443.0,46.5,11.0,0,0,0,9AAFB7
+12,power,P45,LH motor inverter,408.0,-48.5,-14.0,454.0,-17.5,6.0,0,0,0,223743
+12,power,P46,LH motor inverter connector,448.0,-38.0,6.0,452.0,-28.0,8.4,0,0,0,DA9E38
+12,power,P47,LH inverter fin 1,411.0,-46.5,6.0,413.0,-19.5,11.0,0,0,0,9AAFB7
+12,power,P48,LH inverter fin 2,417.0,-46.5,6.0,419.0,-19.5,11.0,0,0,0,9AAFB7
+12,power,P49,LH inverter fin 3,423.0,-46.5,6.0,425.0,-19.5,11.0,0,0,0,9AAFB7
+12,power,P50,LH inverter fin 4,429.0,-46.5,6.0,431.0,-19.5,11.0,0,0,0,9AAFB7
+12,power,P51,LH inverter fin 5,435.0,-46.5,6.0,437.0,-19.5,11.0,0,0,0,9AAFB7
+12,power,P52,LH inverter fin 6,441.0,-46.5,6.0,443.0,-19.5,11.0,0,0,0,9AAFB7
+13,harness,H01,RH data corridor,209.0,54.0,-14.0,367.0,58.0,-4.0,0,0,0,DA9E38
+13,harness,H02,RH power corridor,342.0,59.5,-14.0,398.0,64.5,-2.0,0,0,0,E05B32
+13,harness,H03,LH data corridor,209.0,-58.0,-14.0,367.0,-54.0,-4.0,0,0,0,DA9E38
+13,harness,H04,LH power corridor,342.0,-64.5,-14.0,398.0,-59.5,-2.0,0,0,0,E05B32
+13,harness,H05,RH motor feeder,404.5,51.5,-14.0,489.5,56.5,-4.0,0,0,0,E05B32
+13,harness,H06,LH motor feeder,404.5,-56.5,-14.0,489.5,-51.5,-4.0,0,0,0,E05B32
+13,harness,H07,RH command ribbon,121.0,35.5,-14.0,169.0,38.5,-8.0,0,0,0,DA9E38
+13,harness,H08,RH isolated feedthrough,398.5,54.5,-11.0,403.5,57.5,-3.0,0,0,0,E05B32
+13,harness,H09,LH command ribbon,121.0,-38.5,-14.0,169.0,-35.5,-8.0,0,0,0,DA9E38
+13,harness,H10,LH isolated feedthrough,398.5,-57.5,-11.0,403.5,-54.5,-3.0,0,0,0,E05B32
+14,cold_plate,T01,Thermal carrier,209.0,-46.0,13.0,375.0,46.0,17.0,0,0,58,9AAFB7
+14,cold_plate,T02,Coolant path 1,225.0,-35.5,17.0,359.0,-30.5,20.0,0,0,58,00898C
+14,cold_plate,T03,Coolant path 2,225.0,-24.5,17.0,359.0,-19.5,20.0,0,0,58,00898C
+14,cold_plate,T04,Coolant path 3,225.0,-13.5,17.0,359.0,-8.5,20.0,0,0,58,00898C
+14,cold_plate,T05,Coolant path 4,225.0,-2.5,17.0,359.0,2.5,20.0,0,0,58,00898C
+14,cold_plate,T06,Coolant path 5,225.0,8.5,17.0,359.0,13.5,20.0,0,0,58,00898C
+14,cold_plate,T07,Coolant path 6,225.0,19.5,17.0,359.0,24.5,20.0,0,0,58,00898C
+14,cold_plate,T08,Coolant path 7,225.0,30.5,17.0,359.0,35.5,20.0,0,0,58,00898C
+14,cold_plate,T09,Header 220,215.0,-41.0,17.0,225.0,41.0,20.0,0,0,58,68C8C2
+14,cold_plate,T10,Header 364,359.0,-41.0,17.0,369.0,41.0,20.0,0,0,58,68C8C2
+15,optical_layer,T11,Optical substrate,209.0,-46.0,20.0,375.0,46.0,22.0,0,0,88,223743
+15,optical_layer,T12,Fiber trace 1,215.0,-34.8,22.0,369.0,-33.2,23.0,0,0,88,DA9E38
+15,optical_layer,T13,Fiber trace 2,215.0,-17.8,22.0,369.0,-16.2,23.0,0,0,88,DA9E38
+15,optical_layer,T14,Fiber trace 3,215.0,-0.8,22.0,369.0,0.8,23.0,0,0,88,DA9E38
+15,optical_layer,T15,Fiber trace 4,215.0,16.2,22.0,369.0,17.8,23.0,0,0,88,DA9E38
+15,optical_layer,T16,Fiber trace 5,215.0,33.2,22.0,369.0,34.8,23.0,0,0,88,DA9E38
+16,insulation,T17,Insulation,209.0,-46.0,23.0,375.0,46.0,29.0,0,0,111,DDBF92
+17,cooling,T18,Fiber reader,369.0,-58.0,-14.0,395.0,-42.0,3.0,0,0,0,00898C
+17,cooling,T19,Fiber reader connector,389.0,-55.0,3.0,393.0,-45.0,5.4,0,0,0,DA9E38
+17,cooling,T20,Temperature acquisition,369.0,42.0,-14.0,395.0,58.0,3.0,0,0,0,68C8C2
+17,cooling,T21,Temperature acquisition connector,389.0,45.0,3.0,393.0,55.0,5.4,0,0,0,DA9E38
+17,cooling,T22,RH coolant drive,460.0,19.0,-14.0,494.0,43.0,-1.0,0,0,0,00898C
+17,cooling,T23,RH coolant drive connector,488.0,26.0,-1.0,492.0,36.0,1.4,0,0,0,DA9E38
+17,cooling,T24,RH pump body,467.0,21.0,-1.0,487.0,41.0,9.0,0,0,0,68C8C2
+17,cooling,T25,RH pump inlet,473.0,27.0,9.0,481.0,35.0,13.0,0,0,0,607681
+17,cooling,T26,RH fluid line corridor,407.5,11.0,-14.0,504.5,15.0,-8.0,0,0,0,68C8C2
+17,cooling,T27,LH coolant drive,460.0,-43.0,-14.0,494.0,-19.0,-1.0,0,0,0,00898C
+17,cooling,T28,LH coolant drive connector,488.0,-36.0,-1.0,492.0,-26.0,1.4,0,0,0,DA9E38
+17,cooling,T29,LH pump body,467.0,-41.0,-1.0,487.0,-21.0,9.0,0,0,0,68C8C2
+17,cooling,T30,LH pump inlet,473.0,-35.0,9.0,481.0,-27.0,13.0,0,0,0,607681
+17,cooling,T31,LH fluid line corridor,407.5,-15.0,-14.0,504.5,-11.0,-8.0,0,0,0,68C8C2
+17,cooling,T32,Reservoir,408.0,-9.0,-14.0,438.0,9.0,9.0,0,0,0,68C8C2
+17,cooling,T33,Reservoir connector,432.0,-5.0,9.0,436.0,5.0,11.4,0,0,0,DA9E38
+17,cooling,T34,Heat exchanger core,444.0,-9.0,-14.0,496.0,9.0,2.0,0,0,0,607681
+17,cooling,T35,HX fin 1,446.25,-8.5,2.0,447.75,8.5,8.0,0,0,0,9AAFB7
+17,cooling,T36,HX fin 2,451.75,-8.5,2.0,453.25,8.5,8.0,0,0,0,9AAFB7
+17,cooling,T37,HX fin 3,457.25,-8.5,2.0,458.75,8.5,8.0,0,0,0,9AAFB7
+17,cooling,T38,HX fin 4,462.75,-8.5,2.0,464.25,8.5,8.0,0,0,0,9AAFB7
+17,cooling,T39,HX fin 5,468.25,-8.5,2.0,469.75,8.5,8.0,0,0,0,9AAFB7
+17,cooling,T40,HX fin 6,473.75,-8.5,2.0,475.25,8.5,8.0,0,0,0,9AAFB7
+17,cooling,T41,HX fin 7,479.25,-8.5,2.0,480.75,8.5,8.0,0,0,0,9AAFB7
+17,cooling,T42,HX fin 8,484.75,-8.5,2.0,486.25,8.5,8.0,0,0,0,9AAFB7
+17,cooling,T43,HX fin 9,490.25,-8.5,2.0,491.75,8.5,8.0,0,0,0,9AAFB7
+17,cooling,T44,Leak strip,227.0,-1.0,12.0,327.0,1.0,13.0,0,0,0,337BA5
+18,fan_rh,F01,RH pylon,463.0,30.0,33.686,505.0,42.0,53.834,0,355,0,607681
+18,fan_rh,F02,RH duct,447.0,14.0,53.0,525.0,58.0,97.0,0,355,0,223743
+18,fan_rh,F03,RH intake lip,441.0,14.0,53.0,447.0,58.0,97.0,0,355,0,E05B32
+18,fan_rh,F04,RH motor case,472.0,29.0,68.0,514.0,43.0,82.0,0,355,0,9AAFB7
+18,fan_rh,F05,RH rotor hub,454.0,30.0,69.0,472.0,42.0,81.0,0,355,0,607681
+18,fan_rh,F06,RH spinner,444.0,30.0,69.0,454.0,42.0,81.0,0,355,0,DA9E38
+18,fan_rh,F07,RH rotor blade 1,460.0,35.0,80.916,464.0,37.0,94.0,0,355,0,9AAFB7
+18,fan_rh,F08,RH rotor blade 2,460.0,21.858,78.476,464.0,32.524,89.142,0,355,0,9AAFB7
+18,fan_rh,F09,RH rotor blade 3,460.0,17.0,74.0,464.0,30.084,76.0,0,355,0,9AAFB7
+18,fan_rh,F10,RH rotor blade 4,460.0,21.858,60.858,464.0,32.524,71.524,0,355,0,9AAFB7
+18,fan_rh,F11,RH rotor blade 5,460.0,35.0,56.0,464.0,37.0,69.084,0,355,0,9AAFB7
+18,fan_rh,F12,RH rotor blade 6,460.0,39.476,60.858,464.0,50.142,71.524,0,355,0,9AAFB7
+18,fan_rh,F13,RH rotor blade 7,460.0,41.916,74.0,464.0,55.0,76.0,0,355,0,9AAFB7
+18,fan_rh,F14,RH rotor blade 8,460.0,39.476,78.476,464.0,50.142,89.142,0,355,0,9AAFB7
+18,fan_rh,F15,RH stator 1,492.5,21.794,79.507,503.5,31.493,89.206,0,355,0,607681
+18,fan_rh,F16,RH stator 2,492.5,21.794,60.794,503.5,31.493,70.493,0,355,0,607681
+18,fan_rh,F17,RH stator 3,492.5,40.507,60.794,503.5,50.206,70.493,0,355,0,607681
+18,fan_rh,F18,RH stator 4,492.5,40.507,79.507,503.5,50.206,89.206,0,355,0,607681
+19,fan_lh,F19,LH pylon,463.0,-42.0,33.686,505.0,-30.0,53.834,0,355,0,607681
+19,fan_lh,F20,LH duct,447.0,-58.0,53.0,525.0,-14.0,97.0,0,355,0,223743
+19,fan_lh,F21,LH intake lip,441.0,-58.0,53.0,447.0,-14.0,97.0,0,355,0,E05B32
+19,fan_lh,F22,LH motor case,472.0,-43.0,68.0,514.0,-29.0,82.0,0,355,0,9AAFB7
+19,fan_lh,F23,LH rotor hub,454.0,-42.0,69.0,472.0,-30.0,81.0,0,355,0,607681
+19,fan_lh,F24,LH spinner,444.0,-42.0,69.0,454.0,-30.0,81.0,0,355,0,DA9E38
+19,fan_lh,F25,LH rotor blade 1,460.0,-37.0,80.916,464.0,-35.0,94.0,0,355,0,9AAFB7
+19,fan_lh,F26,LH rotor blade 2,460.0,-50.142,78.476,464.0,-39.476,89.142,0,355,0,9AAFB7
+19,fan_lh,F27,LH rotor blade 3,460.0,-55.0,74.0,464.0,-41.916,76.0,0,355,0,9AAFB7
+19,fan_lh,F28,LH rotor blade 4,460.0,-50.142,60.858,464.0,-39.476,71.524,0,355,0,9AAFB7
+19,fan_lh,F29,LH rotor blade 5,460.0,-37.0,56.0,464.0,-35.0,69.084,0,355,0,9AAFB7
+19,fan_lh,F30,LH rotor blade 6,460.0,-32.524,60.858,464.0,-21.858,71.524,0,355,0,9AAFB7
+19,fan_lh,F31,LH rotor blade 7,460.0,-30.084,74.0,464.0,-17.0,76.0,0,355,0,9AAFB7
+19,fan_lh,F32,LH rotor blade 8,460.0,-32.524,78.476,464.0,-21.858,89.142,0,355,0,9AAFB7
+19,fan_lh,F33,LH stator 1,492.5,-50.206,79.507,503.5,-40.507,89.206,0,355,0,607681
+19,fan_lh,F34,LH stator 2,492.5,-50.206,60.794,503.5,-40.507,70.493,0,355,0,607681
+19,fan_lh,F35,LH stator 3,492.5,-31.493,60.794,503.5,-21.794,70.493,0,355,0,607681
+19,fan_lh,F36,LH stator 4,492.5,-31.493,79.507,503.5,-21.794,89.206,0,355,0,607681

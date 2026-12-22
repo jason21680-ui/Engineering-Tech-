@@ -1,0 +1,26 @@
+name: Portfolio checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  examples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python cnc/repeatability.py cnc/synthetic.csv
+          python hypercube/cube.py
+          python matching/matching.py
+          python chemistry/four_arm/verify_probe.py
+          python chemistry/six_arm/Six_Arm_Check.py
+          python words/check_3712.py
+          python words/verify.py > actual.txt
+          diff -u words/expected.txt actual.txt
+      - run: |
+          python -m pip install -r ocean/requirements.txt -r quantum/requirements.txt
+          python ocean/ocean_station.py selftest
+          python quantum/qsl_verify.py

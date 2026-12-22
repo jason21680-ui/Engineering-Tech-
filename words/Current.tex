@@ -1,0 +1,117 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,geometry}
+\geometry{margin=1in}
+\newcommand{\Pp}{\par\noindent\textbf{[PROVED]}\ }
+\newcommand{\K}{\par\noindent\textbf{[KNOWN]}\ }
+\newcommand{\V}{\par\noindent\textbf{[VERIFIED]}\ }
+\newcommand{\C}{\par\noindent\textbf{[CONJECTURED]}\ }
+\newcommand{\E}{\mathbb E}
+\newcommand{\Var}{\operatorname{Var}}
+\setlength{\parskip}{4pt}
+\title{Minimum repetitions at fixed signed current\\in three-colour circular words}
+\author{Research draft for Jason Northrup\\\small AI-assisted; priority not asserted}
+\date{}
+\begin{document}\maketitle
+\begin{abstract}
+\Pp For positive prescribed multiplicities we determine the bottom of the joint support of repetitions and directed current. A block bijection counts one region; in the other at most three transition tables suffice. Cutting a marked edge gives the linear distribution. We also prove a joint central limit theorem by joining permutation cycles.
+\V Exact coefficient checks cover all positive sorted triples of total size at most 30.
+\end{abstract}
+\section{Problem and precedents}
+\noindent Convention: a tag governs its paragraph, including displays. Definitions and instructions are not evidence claims.
+
+Arrange distinct objects of colours $0,1,2$ with counts $1\le a\le b\le c$ in a directed circle, modulo rotation only. Put $n=a+b+c$, $N_{ij}=$ number of steps $i\to j$ including closure, $d=\sum N_{ii}$, $f=N_{01}-N_{10}$, $r=|f|$, $k=a+b-r$. Write $H(d,f)$ for the number of tours. 
+\Pp Starting at a specified object of colour zero gives exactly $(n-1)!$ tours, since all other objects can be ordered freely. This is not a count of unlabelled necklaces: periodic colour words have nontrivial rotational stabilizers. In a seating problem $d$ charges like neighbours while $f$ measures net orientation; reversing seats changes the sign of $f$ but preserves $d$.
+\K Whittle [1] treats transition totals of Markov chains; Jackson and Goulden [2] connect sequence enumeration with the BEST theorem. These finer counts already supply the machinery for the joint distribution. MacMahon's master theorem [3] concerns reciprocal determinants; the single-cycle series below uses a logarithm. The cluster method [4] marks pattern occurrences, for example the three equal bigrams; closure must also be handled.
+\K Ellzey and Wachs [5] enumerate Smirnov words by cyclic descents, including the distinct-endpoint restriction. The Carlitz restriction of unequal successive parts is a linear analogue [6].
+\Pp At each colour entrances equal exits, hence $N_{01}-N_{10}=N_{12}-N_{21}=N_{20}-N_{02}$. Thus ascents minus descents are $f+f-f=f$. On collapsing cyclic constant runs there are $n-d$ letters and $(n-d-f)/2$ cyclic descents. For a direct reduction to [5], sum over positive run counts $q_i$ with $\sum q_i=n-d$. Take their distinct-endpoint indexed word count at that descent number, multiply by $\prod_i\binom{n_i-1}{q_i-1}$ for positive ordered run lengths and by $\prod_i n_i!$ for labels, then divide by $n-d$: every labelled circle has exactly that many choices of initial run. Here $(n_0,n_1,n_2)=(a,b,c)$.
+\section{Support and the upper-size region}
+\Pp \textbf{Theorem 1.} Apart from $(1,1,1;0)$ the support in $f$ is exactly $-a\le f\le a$. Its minimum defect is
+\[
+ D(f)=\begin{cases}c-k&c\ge k,\\(k-c)\bmod 2&c<k.\end{cases}
+\]
+For $c\ge k$ the count at this minimum for one specified sign is
+\[
+ \binom ar\binom br r!(k-1)!\,c!\binom{c-1}{k-1}.
+\]
+\Pp \emph{Proof.} There are only $a$ entrances to and departures from zero. Reverse if necessary so $f\ge0$. With $i=N_{00},j=N_{11},h=N_{22},x=N_{10}$, subtract the counts of edges internal to $\{0,1\}$ from those internal to $\{2\}$: crossing edges cancel by balance. Therefore
+\[
+ h=c-k+i+j+2x,\qquad d=c-k+2(i+j+x).
+\]
+For $c\ge k$ equality requires $i=j=x=0$. Every maximal non-2 block is then a singleton or a directed $01$, with precisely $r$ pairs. Choose and match their labels, cyclically order the $k$ distinct blocks, and starting after the block containing the anchor distribute an ordered list of twos in $k$ nonempty runs. Reading maximal blocks recovers every choice uniquely. This proves the first case, including $k=1$.
+\Pp For $c<k$ the identity forces the stated parity. To attain it let $e=(k-c)\bmod 2$ and set $(i,j,h)=(0,0,e)$. Start with $r$ copies of the directed triangle $0120$ and the indicated loops. The remaining required outdegrees are $u=a-r,v=b-r,w=c-r-e$. Add oppositely directed pairs on $01,12,20$ respectively in numbers
+\[
+ x=(u+v-w)/2,\quad y=(v+w-u)/2,\quad z=(w+u-v)/2.
+\]
+These are integers by parity. We have $u+v>w$, $w\ge v-1$, and $u\ge1$ since $r=a$ would give $k=b\le c$. Thus all are nonnegative. Each pair on $01$ cancels in the current and uses two non-2 adjacencies; in particular $2x=k-c+e$.
+\Pp For $r>0$ the triangle connects the graph. Otherwise the nonloop degrees are positive unless $c=e=1$, exactly the excluded case. Three nonisolated vertices with symmetric edges are connected. Follow unused arcs until stuck; balance forces return to the start. If arcs remain, connectivity gives a visited vertex with unused outgoing arc; splice another such closed walk there until exhausted. Assign labels in occurrence order, anchoring at zero. This constructs a tour. Three distinct colours appearing once necessarily follow one orientation of a triangle, excluding zero current. This completes the proof.
+\Pp The ordering matters: $(1,4,1)$ with the first two colours marked and zero current has at least two repeats by the four-versus-two gap bound, not zero. If $a=0$ the anchor is undefined; reanchoring on a present colour forces zero current. For two positive counts the minimum is their absolute difference: each minority symbol can separate at most one majority gap and alternating until the minority is exhausted attains the bound. For one colour every edge repeats, counting a one-letter closure as a loop.
+\section{Counting the cancelling pairs}
+\Pp \textbf{Theorem 2.} For any $d$ and attainable $f$ sum over nonnegative $i+j+h=d$. Use the same half-sums as above but now $u=a-r-i,v=b-r-j,w=c-r-h$. Discard nonintegral or negative pair counts. With $L=(i,j,h)$,
+\[
+ H(d,f)=\sum_L
+ \frac{[(x+r)(y+r)+z(x+y+r)]\prod_{s\in(a,b,c)}s!(s-1)!}
+ {i!j!h!\prod_{p\in(x,y,z)}p!(p+r)!}.
+\]
+Products include repetitions. In particular for $c<k$ use just $L=(0,0,0)$ for even gap and the three unit vectors for odd gap, discarding invalid terms.
+\Pp \emph{Proof.} For positive or zero current the forward multiplicities on $01,12,20$ must be $x+r,y+r,z+r$, with reverse counts $x,y,z$ by balance. The outdegrees uniquely force the displayed half-sums. Temporarily distinguish all arcs. Start at 2. Last exits from 0 and 1 must lead toward 2, since after entering a nonroot its last departure must still be possible. Choices are $01,12$ or $02,10$ or $02,12$, giving the bracket. Order remaining outgoing arcs freely at each vertex, placing the selected exits last. Following these queues cannot stop except at 2. If unused arcs remain they are balanced, and following unused last exits from an unused tail forces an unused exit at 2, a contradiction.
+\Pp The queues give $a-1,b-1,c$ factorial factors. Erase arc labels by dividing by all entry factorials, since the positions of each type can be independently labelled. Assign vertex labels in $\prod s!$ ways and divide by $c$ possible initial objects of colour 2. This gives the claimed expression even for disconnected tables, whose bracket vanishes. Reversal gives the negative case.
+\section{Generating functions and paths}
+\Pp For any number $m$ of colours define $M_{ij}=X_j t^{[i=j]}q^{[ij=01]-[ij=10]}$, where $ij$ denotes an ordered pair. The polynomial enumerating tours of inventory $\nu$ is
+\[
+ (\prod\nu_i!)[X^\nu](-\log\det(I-M)).
+\]
+Indeed $\operatorname{tr}M^n$ lists all indexed closed words by multiplying successive edge weights. Assign labels, then divide by $n$ rotations. Summing the traces divided by length gives the logarithm: differentiating $-\log\det(I-sM)$ by cofactor expansion gives $\operatorname{tr}((I-sM)^{-1}M)$; expand geometrically and integrate from zero.
+\Pp In three colours write $P=1-\det(I-M)$. Expansion by permutations gives
+\[
+ P=t\sum X_i+(1-t^2)\sum_{i<j}X_iX_j+
+ (t^3-3t+q+q^{-1})X_0X_1X_2 .
+\]
+Thus indexed coefficients follow from $(1-P)R=\sum X_i\partial_i P$ for $R=\sum_{n\ge1}\operatorname{tr}M^n$.
+\Pp \textbf{Linear analogue.} Count all labelled lists, not anchored lists. Replace the logarithm by $X^\top(I-M)^{-1}{\bf1}$, since the first letter has weight $X_i$ and there is no return. Equivalently for each circular table with count $B$ in Theorem 2, add
+\[
+ B\,t^d q^f\{d/t+N_{01}/q+N_{10}q+n-d-N_{01}-N_{10}\}.
+\]
+Each cut removes precisely its edge weight; closing a list uniquely inverts the cut. At target current $g$, take the minimum exponent among positive terms with $f=g,g\pm1$ contributing to $q^g$ and sum their multipliers at that minimum. This finite formula gives both the minimum and its count, without a path DP. For $(1,1,1)$ the list $021$ now permits zero current.
+\Pp \textbf{More colours.} Merge all colours beyond 1 into a third class of size $C$. This preserves current in both directions since any merged positions can be refined arbitrarily. For $m\ge4$ positive colours all $|f|\le\min(a,b,C)$ occur: permute the merged triple into sorted order, which changes current at most by sign by balance, then apply Theorem 1. For two colours balance forces zero. The old defect formula fails: $0123$ has current 1 and no repeats, unlike its merger $0122$.
+\Pp A reduced minimum formula is available. Over feasible merged tables of target current (positive bracket), minimize
+\[
+ i+j+\max(0,2L-C-s),\qquad s=C-h,
+\]
+where $L$ is the largest merged constituent. Indeed there are $s$ nonempty runs to refill. The $C-L$ other letters plus $s$ starts allow at most $C-L+s$ separated majority groups. When $2L>C$, alternate majority and others beginning and ending with majority and append excess majority; cut first at repeats and then elsewhere to obtain $s$ lists. When $2L\le C$, sort by decreasing multiplicity and fill odd positions then even positions. Equal neighbours across the wrap would require a block spanning at least $\lceil C/2\rceil$ fill positions (the closest such neighbours are $2j+1,2j$). Equality requires even $C$ and a half-length block straddling the wrap, impossible since any such block comes first or fills the second half. Cut anywhere. Concatenate the lists into the prescribed run slots, choosing their lengths freely; the merged table records only the total internal edges. This proves sharpness.
+\section{Fluctuations under uniform sampling}
+\Pp Put $S=\sum n_i(n_i-1)$ and $T=\sum n_i(n_i-1)^2$. In the three-colour model
+\begin{align*}
+ \E d&=S/(n-1),& \E f&=\operatorname{Cov}(d,f)=0,\\
+ \Var d&=\E d+(S^2-2T)/((n-1)(n-2))-(\E d)^2,
+ &\Var f&=2abc/((n-1)(n-2)).
+\end{align*}
+\Pp Reversal proves the zeros. A specified directed edge has probability $1/(n-1)$ by contraction; two distinct compatible edges have probability $1/((n-1)(n-2))$ by contracting chains. Among $S^2$ pairs of like-colour edges remove $T$ sharing a tail and $T$ sharing a head, restore $S$ identical pairs counted twice and remove $S$ reversed pairs. This gives the factorial second moment. For $f^2$ the diagonal contributes $2ab/(n-1)$; each sign has $ab(a-1)(b-1)$ ordered distinct compatible pairs and each mixed order has $ab(ab-1)$, giving the formula.
+\K Hoeffding's combinatorial central limit theorem [7] applies to doubly centred permutation sums with maximum entry negligible compared with their standard deviation.
+\Pp Suppose $n_i/n\to p_i>0$. After centring and dividing by $\sqrt n$, the limiting law is independent normal with variances $A+A^2-2B$ and $2p_0p_1p_2$, where $A=\sum p_i^2,B=\sum p_i^3$. These limits follow by substitution in the variances (combine the $S^2$ terms first). For any nonzero linear combination use the corresponding edge score matrix on labels, including hypothetical self edges. Subtract row and column means and add the grand mean, changing the sum only by a constant. Entries remain bounded. The limiting mean square is positive: an additive row-plus-column matrix would have vanishing two-by-two contrasts. A principal two-colour contrast forces the diagonal-score coefficient to vanish; then rows 0,2 and columns 1,2 force the current coefficient to vanish.
+\Pp For a uniform permutation, the centred matrix sum has variance the sum of squared entries divided by $n-1$: diagonal terms give the sum divided by $n$, distinct rows and columns give the sum divided by $n(n-1)$ by zero margins. Thus [7] applies. Join two uniformly selected distinct cycles by swapping successors of one uniform vertex in each, repeating until one remains. Relabelling symmetry makes the result a uniform tour. Each swap costs a bounded amount. The cycle count has second moment $O(\log^2 n)$ since inserting successive labels independently as singletons or after an existing label, uniformly among all positions, produces a uniform permutation by unique deletion, with singleton probabilities $1/j$. Hence the normalized difference tends to zero in mean square, including after centring. This transfers the normal limit and variance; applying this to every linear combination proves the joint assertion.
+\section{Verification and interpretation}
+\V In CPython 3.12.16, \texttt{python verify.py} compares an anchored recursion with the determinant recurrence and transition-table counts. The recursion appends each available colour once, updating both scores and closing to zero at exhaustion. Scaling by $(a-1)!b!c!$ gives labelled counts. A separate open recursion omits closure and starts with no previous symbol. Exact comparisons include all linear coefficients, the cyclic moments and the following counts (signed, excluding the impossible case):
+\[
+\begin{array}{r|rrrr}
+ n&\text{triples}&\text{nonzero cyclic cells}&c\ge k&c<k\\\hline
+22&40&1735&218&58\\
+\le22&314&9113&1438&379\\
+\le30&785&38215&4376&1208
+\end{array}
+\]
+\V With seed 3712 and 500 shuffles per size, using $a=\lfloor3n/22\rfloor,b=\lfloor7n/22\rfloor$, the squared standardized radius was at most $5.991465$ in 476, 476 and 479 samples at $10^3,10^4,10^5$ respectively. The script compares integer products, not rounded scores. These are finite pseudo-random sample counts only.
+\Pp Independent standard normals give probability $1-\exp(-5.991465/2)$ by polar integration, about 95 percent. Agreement of one radial diagnostic cannot establish joint normality: concentrating the same radii along a line would pass it.
+\Pp For $(3,7,12)$ the minima for $r=0,1,2,3$ are $2,3,4,5$. The motivating 132 comes from filling triangles in the graph with only cross-colour edges. Its top chains are arrays on triples. Zero boundary means every line sum vanishes; the entries away from a fixed base index in each coordinate are free since products of differences from base vectors have zero line sums and restrict to the elementary arrays. The remaining entries are forced successively by line sums. There are no tetrahedra, so the second homology rank is $(a-1)(b-1)(c-1)=132$. No step of the enumeration requires this condition.
+\section{Open problems}
+Can the linear minimum be expressed without ranging over circular tables? Can one prescribe several independent currents and still count minimizers with boundedly many terms? What local limit theorem holds on the parity lattice?
+\section*{References}
+\begin{enumerate}
+\item P. Whittle, Some Distribution and Moment Formulae for the Markov Chain, JRSS B 17 (1955), 235--242.
+\item D. M. Jackson and I. P. Goulden, Sequence enumeration and the de Bruijn--van Aardenne Ehrenfest--Smith--Tutte theorem, Canad. J. Math. 31 (1979), 488--495.
+\item An Invitation to Formal Power Series, Theorem 9.9, doi:10.1365/s13291-022-00256-6.
+\item J. Noonan and D. Zeilberger, The Goulden--Jackson Cluster Method: Extensions, Applications and Implementations, arXiv:math/9806036.
+\item B. Ellzey and M. L. Wachs, On enumerators of Smirnov words by descents and cyclic descents, arXiv:1901.01591.
+\item A. Knopfmacher and H. Prodinger, On Carlitz compositions, European J. Combin. 19 (1998), 579--589.
+\item W. Hoeffding, A combinatorial central limit theorem, Ann. Math. Statist. 22 (1951), doi:10.1214/aoms/1177729545.
+\end{enumerate}
+\end{document}
