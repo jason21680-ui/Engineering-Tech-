@@ -1,0 +1,15 @@
+name: Check tracer models
+on:
+  push:
+    branches: [chemistry]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cd four_arm && sha256sum -c SHA256SUMS.txt
+      - run: python3 four_arm/verify_probe.py
+      - run: python3 six_arm/Six_Arm_Check.py

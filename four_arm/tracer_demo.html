@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What four reactive tips can tell you</title>
+<style>
+:root{--ink:#132c39;--sea:#006c65;--light:#e2f3ee;--fire:#b84920;--low:#465c66;--line:#d3dfe2}
+*{box-sizing:border-box}body{margin:0;background:#f3f6f6;color:var(--ink);font-family:system-ui,Arial,sans-serif;line-height:1.45}
+main{max-width:850px;margin:auto;padding:24px 18px 38px}header{border-top:4px solid var(--sea);padding:17px 0 14px}
+small,footer,.note{font-size:.86rem;color:var(--low)}.eyebrow{letter-spacing:.08em;font: .79rem ui-monospace,monospace;color:var(--sea)}
+h1{font-size:clamp(1.6rem,5vw,2.2rem);margin:8px 0 6px;line-height:1.13;letter-spacing:-.03em}
+p{margin:7px 0;color:var(--low)}label{font-weight:650;display:flex;gap:10px;justify-content:space-between;font-size:.94rem;align-items:center}
+input{width:100%;accent-color:var(--sea);margin:4px 0;height:32px;cursor:pointer}output{font-variant-numeric:tabular-nums;color:var(--sea)}
+.controls,.result,.plotbox{padding:18px;background:white;border-radius:12px;border:1px solid var(--line)}
+.buttons{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0 18px}
+button{background:white;border:1px solid #97b8b4;padding:10px 12px;border-radius:30px;color:var(--sea);font:600 .82rem system-ui;cursor:pointer}
+button[aria-pressed=true]{background:var(--sea);color:white}
+.controls{margin-bottom:12px}.fig{display:grid;grid-template-columns:1fr 1fr;gap:11px}.bars{margin:13px 23px 0;position:relative;height:112px;border-bottom:1px solid #899a9f}
+.band{position:absolute;left:25%;right:25%;height:100%;background:var(--light)}
+.bar{position:absolute;bottom:0;width:14px;margin-left:-7px;background:var(--sea)}
+.bar.bad{background:var(--fire)}.bar span{font-variant-numeric:tabular-nums;left:50%;transform:translateX(-50%);width:max-content;position:absolute;bottom:calc(100% + 3px);font-size:.79rem;font-weight:700;color:var(--ink)}
+.bar .tick{bottom:auto;top:calc(100% + 5px);font-weight:400;color:var(--low)}
+.caption{margin-top:31px;font-size:.8rem;text-align:center;color:var(--low)}
+h2{font-size:1rem;margin:0 0 4px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:13px}
+.stats div{padding:13px 15px;background:var(--ink);border-radius:10px;color:white;font-size:.85rem}
+.stats div:nth-child(2){background:var(--sea)}
+.stats strong{display:block;font-size:clamp(1.5rem,5vw,2.05rem);font-variant-numeric:tabular-nums;line-height:1.2;margin-top:4px}
+.result{margin-top:12px}.result p{font-size:.91rem}
+table{width:100%;border-collapse:collapse;text-align:right;font-variant-numeric:tabular-nums;font-size:.94rem}
+td,th{padding:7px 3px;border-bottom:1px solid var(--line)}th{font-size:.85rem}td:first-child,th:first-child{text-align:left}
+summary{cursor:pointer;color:var(--sea);font-weight:bold}details{margin-top:15px}.math{font-family:Georgia,serif;font-size:1.06rem;line-height:1.6}
+footer{padding:17px 2px 0}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #b84920;outline-offset:2px}
+@media(max-width:700px){.fig{grid-template-columns:1fr}.controls,.plotbox,.result{padding:14px}.bars{height:94px}.stats div{padding:11px}.buttons{gap:5px}button{padding:9px 10px}}
+</style></head>
+<body><main>
+<header><div class="eyebrow">PROCESS CHEMISTRY &nbsp; / &nbsp; SIMULATION</div>
+<h1>What four reactive tips can tell you</h1>
+<p>Both runs have a mean reaction probability of 50% and a variance of 0.04. Move the outer paths in run B. The path weights change to keep those two statistics fixed.</p></header>
+<section class="controls">
+<label for="distance">Run B outer probabilities <output style="white-space:nowrap" id="extremes"></output></label>
+<input type="range" id="distance" min="20" max="50" value="40" step="1">
+<div class="buttons"><button data-d="20">Match A</button><button data-d="25">At limits</button><button data-d="40">Report example</button><button data-d="50">0% and 100%</button></div>
+<label for="error">Allowed profile error <output id="delta"></output></label>
+<input type="range" id="error" min="0" max="6" value="0" step="0.1">
+<small>Assumed total variation error, equal to half the sum of the five absolute fraction errors. The upper setting is for illustration.</small>
+</section>
+<div class="fig">
+<section class="plotbox"><h2>Run A · Reference</h2><div class="bars" id="A" role="img"></div><div class="caption">Reaction probability per tip</div></section>
+<section class="plotbox"><h2>Run B · Adjustable</h2><div class="bars" id="B" role="img"></div><div class="caption">Reaction probability per tip</div></section>
+</div>
+<p class="note">Bar height shows the share of tracer on a path. The shaded zone includes both limits, 25% and 75%. Orange bars are outside it.</p>
+<section class="stats" aria-live="polite"><div>Run B outside by design<strong id="actual"></strong></div><div>Lower bound from readings¹<strong id="bound"></strong></div></section>
+<p class="note" id="explain"></p>
+<section class="result"><h2>Predicted molar fractions</h2>
+<p>The count records how many of the molecule’s four acetyl caps have come off. Values below come from the ideal model.</p>
+<table><thead><tr><th>Caps off</th><th>Run A</th><th>Run B</th><th>B minus A</th></tr></thead><tbody id="rows"></tbody></table>
+<details><summary>How the calculation works</summary>
+<p>For each path, a tip reacts with probability p. Assume the four tips act independently on that path. The number of reactions is binomial. Average the five predicted count fractions over the paths, using their weights.</p>
+<div class="math">S = f₀ − 4f₁/3 + 13f₂/9 − 4f₃/3 + f₄<br>Lower bound = max(0, S − 25δ/9)</div>
+<p>Here δ is the allowed total variation error as a fraction. The plotted profiles always show the underlying ideal predictions. The error setting adds a conservative allowance to the bound.</p>
+<p>For any tip count up to three, both runs would have exactly the same count probabilities. All the adjustable mixtures are symmetric about 0.5 with the same variance, so their first three moments match.</p>
+</details></section>
+<footer>¹ This lower bound concerns tracer paths in run B, conditional on the model and error allowance. Zero is inconclusive. No experimental measurements or product quality claims are implied.</footer>
+</main>
+<script>
+const el=id=>document.getElementById(id);
+const A=[[30,.5],[70,.5]];
+const pct=x=>(100*x).toFixed(2)+'%';
+const label=x=>Number((100*x).toFixed(1))+'%';
+function chart(id,h){
+  const v=h.filter(([p,w])=>w>1e-8);
+  el(id).setAttribute('aria-label',v.map(([p,w])=>label(w)+' of tracer at '+p+'% reaction probability').join(', '));
+  el(id).innerHTML='<div class="band"></div>'+v.map(([p,w])=>'<div class="bar '+((p<25||p>75)?'bad':'')+'" style="left:'+p+'%;height:'+(w*76)+'%"><span>'+label(w)+'</span><span class="tick">'+p+'%</span></div>').join('');
+}
+function profile(h){
+  return [1,4,6,4,1].map((coef,j)=>h.reduce((s,[p,w])=>s+w*coef*(p/100)**j*(1-p/100)**(4-j),0));
+}
+function update(){
+  const d=+el('distance').value,delta=+el('error').value/100,q=(20/d)**2;
+  const B=[[50-d,q/2],[50,1-q],[50+d,q/2]];
+  el('extremes').textContent=(50-d)+'% and '+(50+d)+'%';
+  el('delta').textContent=(delta*100).toFixed(1)+'%';
+  document.querySelectorAll('[data-d]').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.d)===d));
+  chart('A',A);chart('B',B);
+  const a=profile(A),b=profile(B),score=b.reduce((x,y,j)=>x+y*[9,-12,13,-12,9][j]/9,0);
+  const lb=Math.max(0,score-25*delta/9);
+  el('actual').textContent=pct(d>25?q:0);
+  el('bound').textContent=pct(lb);
+  el('explain').textContent=lb>1e-9?'The model requires some tracer outside the target. The five readings need not determine its full share.':d>25?'The allowance hides the evidence of an excursion. A zero bound does not rule out uneven treatment.':'Both runs are within the chosen limits. The lower bound alone cannot establish that all tracer stayed inside.';
+  el('rows').innerHTML=b.map((y,j)=>'<tr><td>'+j+'</td><td>'+a[j].toFixed(4)+'</td><td>'+y.toFixed(4)+'</td><td>'+(y-a[j]>1e-9?'+':'')+(y-a[j]).toFixed(4)+'</td></tr>').join('');
+}
+document.querySelectorAll('input').forEach(s=>s.oninput=update);
+document.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{el('distance').value=b.dataset.d;if(+b.dataset.d===40)el('error').value=0; update()});
+update();
+</script></body></html>
