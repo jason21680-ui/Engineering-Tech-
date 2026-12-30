@@ -10,6 +10,7 @@ Start with the [five-reading CNC example](cnc/), explore the [airframe drawings]
 
 | Project | What to explore | Evidence |
 | --- | --- | --- |
+| [CNC Industrial Intelligence](CNC-Industrial-Intelligence/) | Replay alarm events, check probe deviations and explore cutting physics and fleet monitoring. | Offline demo and 17 checks |
 | [CNC repeatability](cnc/) | How far is a probe reading from the target, and how much does it vary? | Python example with synthetic data |
 | [Ocean Station](ocean/) · [Live Ocean Station app](https://oceanstation.floot.app/) | Collect buoy, tide and sensor records in SQLite and compare forecasts with observations. | Offline self-test with sample records |
 | [AFRA-U](airframe/) | Inspect how the avionics, landing gear and cooling system fit inside a 600 mm demonstrator. | 22-page concept review, DXF views and fit models |
