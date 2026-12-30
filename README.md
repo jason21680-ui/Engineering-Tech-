@@ -11,7 +11,7 @@ Start with the [five-reading CNC example](cnc/), explore the [airframe drawings]
 | Project | What to explore | Evidence |
 | --- | --- | --- |
 | [CNC repeatability](cnc/) | How far is a probe reading from the target, and how much does it vary? | Python example with synthetic data |
-| [Ocean Station](ocean/) | Collect buoy, tide and sensor records in SQLite and compare forecasts with observations. | Offline self-test with sample records |
+| [Ocean Station](ocean/) · [Live Ocean Station app](https://oceanstation.floot.app/) | Collect buoy, tide and sensor records in SQLite and compare forecasts with observations. | Offline self-test with sample records |
 | [AFRA-U](airframe/) | Inspect how the avionics, landing gear and cooling system fit inside a 600 mm demonstrator. | 22-page concept review, DXF views and fit models |
 | [Chemical tracers](chemistry/) | Compare two batches with the same average treatment but different extremes. | Four-arm simulation and six-arm error bounds |
 
